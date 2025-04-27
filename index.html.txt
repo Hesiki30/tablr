@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nawan | Marketing Market</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      text-align: center;
+    }
+    header {
+      background-color: #f8f8f8;
+      padding: 20px;
+    }
+    h1 {
+      margin: 10px 0;
+      font-size: 32px;
+      color: #222;
+    }
+    p {
+      font-size: 18px;
+      color: #666;
+    }
+    .button-container {
+      margin-top: 50px;
+    }
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 15px 30px;
+      font-size: 18px;
+      color: white;
+      background-color: #007bff;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+    .btn:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Nawan Logo" style="height: 80px;">
+  <h1>Marketing Market</h1>
+</header>
+
+<div class="button-container">
+  <a href="brand-dashboard.html" class="btn">Post a Project</a>
+  <a href="agency-dashboard.html" class="btn">Browse Agencies</a>
+</div>
+
+</body>
+</html>
