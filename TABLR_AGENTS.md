@@ -71,4 +71,19 @@ The Owner reads the company book, gives you a status update, and then you work w
 
 Type `/files` to download the documents the team wrote so far (to `tablr/outputs/<session>/`), or `/quit` to download them and leave. The link printed when the session starts shows every step live, including each specialist's work.
 
+## Use it from your phone
+
+1. On your Mac, add the `Documents/tablr` folder under **Claude app → Settings → Claude Code → Remote Control**. Keep the Mac on and Claude running.
+2. On your phone, open the Claude app, go to **Code**, and open the Mac session.
+3. Say things like "ask the Owner what we should decide first". Claude on your Mac runs `tablr/ask.py`, which sends your words to the Owner and shows its reply. `CLAUDE.md` tells it how.
+
+The conversation carries on between messages. Say "start a fresh conversation with the Owner" to begin a new one; the company book still remembers past decisions. Say "get the documents" to download what the team has written.
+
+You can run the same thing in Terminal yourself:
+```sh
+python tablr/ask.py "What should we decide first?"
+python tablr/ask.py --files
+python tablr/ask.py --new "Fresh start: ..."
+```
+
 To change how an agent behaves, edit its file and run the same `ant apply` command again. That creates a new version of the agent, and new sessions use it.
