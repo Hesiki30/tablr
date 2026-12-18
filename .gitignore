@@ -1,2 +1,4 @@
 tablr/outputs/
 __pycache__/
+.venv/
+tablr/.owner-session.json
