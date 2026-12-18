@@ -1,0 +1,8 @@
+# Persistent company book shared by the Tablr team: carries over between sessions.
+name: tablr-company-book
+description: >-
+  Tablr's company book. decisions/ holds the decision log (budget, positioning,
+  range, fragrances, pricing, brand, priorities) with date, owner and reason;
+  plan/ holds the current business plan and budget; research/ holds verified
+  findings with sources; open-questions.md lists what is still undecided.
+  Read it before acting.
